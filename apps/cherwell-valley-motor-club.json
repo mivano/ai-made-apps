@@ -1,0 +1,52 @@
+{
+  "slug": "cherwell-valley-motor-club",
+  "name": "Cherwell Valley Motor Club",
+  "url": "https://cherwellvalleymotorclub.app",
+  "scope": "global",
+  "tagline": {
+    "en": "Drive classic cars around a real English village in 3D.",
+    "nl": "Rij klassieke auto's door een echt Engels dorp in 3D."
+  },
+  "description": {
+    "en": "Drive a 1979 Triumph TR7 or an MG Metro 6R4 on the roads of North Oxfordshire, race friends and set fastest times. The world is built from UK government LIDAR data and OpenStreetMap. Started as 'could I drive around my village on the web?'.",
+    "nl": "Rij klassieke auto's over de wegen van North Oxfordshire, race tegen vrienden. Gebouwd uit LIDAR-data van de Britse overheid en OpenStreetMap."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "driving",
+    "multiplayer",
+    "uk",
+    "lidar"
+  ],
+  "region": "North Oxfordshire (UK)",
+  "languages": [
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "UK Government LIDAR",
+      "url": null,
+      "license": null
+    },
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    }
+  ],
+  "author": {
+    "name": "John Wards",
+    "url": null
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "Claude",
+    "verified": true
+  },
+  "source": "https://news.ycombinator.com/item?id=50574412",
+  "added": "2026-12-29",
+  "status": "active",
+  "screenshot": "screenshots/cherwell-valley-motor-club.jpg"
+}

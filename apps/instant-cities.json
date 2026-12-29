@@ -1,0 +1,55 @@
+{
+  "slug": "instant-cities",
+  "name": "Instant Cities",
+  "url": "https://instantcities.net/en/",
+  "scope": "global",
+  "tagline": {
+    "en": "Famous historic city centres in 3D, by bike, on foot or on horseback.",
+    "nl": "Beroemde binnensteden in 3D, te fiets, te voet of te paard."
+  },
+  "description": {
+    "en": "Free 3D tours and games of historic European centres and beyond, from Bruges and Rome to New York, rebuilt from OpenStreetMap. Includes Amsterdam, Rotterdam and Utrecht. Made by the team behind Instant Gent.",
+    "nl": "Gratis 3D-rondleidingen en games door beroemde steden, nagebouwd uit OpenStreetMap, waaronder Amsterdam, Rotterdam en Utrecht."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "openstreetmap",
+    "amsterdam",
+    "rotterdam",
+    "utrecht",
+    "europe"
+  ],
+  "region": "Europe (incl. NL cities)",
+  "languages": [
+    "en",
+    "nl",
+    "fr"
+  ],
+  "data_sources": [
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    },
+    {
+      "name": "Mapillary",
+      "url": "https://www.mapillary.com",
+      "license": null
+    }
+  ],
+  "author": {
+    "name": "Wouter & Julia",
+    "url": "https://woutersmet.com/"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "Claude Opus",
+    "verified": true
+  },
+  "source": "https://instantcities.net/nl/",
+  "added": "2026-12-29",
+  "status": "active",
+  "screenshot": "screenshots/instant-cities.jpg"
+}

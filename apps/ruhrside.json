@@ -1,0 +1,52 @@
+{
+  "slug": "ruhrside",
+  "name": "Ruhrside",
+  "url": "https://ruhrside.com",
+  "scope": "global",
+  "tagline": {
+    "en": "An open-world game of Mülheim an der Ruhr: walk, drive, sail and fly.",
+    "nl": "Een open-wereldspel van Mülheim an der Ruhr: lopen, rijden, varen en vliegen."
+  },
+  "description": {
+    "en": "The maker's German hometown rebuilt from open map data as an open-world sandbox, with a story campaign, vehicles, boats and planes. Runs in the browser on a computer.",
+    "nl": "De Duitse woonplaats van de maker, nagebouwd uit open kaartdata als open-wereldspel."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "open-world",
+    "germany",
+    "openstreetmap"
+  ],
+  "region": "Mülheim an der Ruhr (Germany)",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "data_sources": [
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    },
+    {
+      "name": "NRW open map data",
+      "url": null,
+      "license": null
+    }
+  ],
+  "author": {
+    "name": "Felix Rieseberg",
+    "url": "https://felixrieseberg.com"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "Claude Opus 5.6",
+    "verified": true
+  },
+  "source": "https://vibl.io/p/ruhrside",
+  "added": "2026-12-29",
+  "status": "active",
+  "screenshot": "screenshots/ruhrside.jpg"
+}
