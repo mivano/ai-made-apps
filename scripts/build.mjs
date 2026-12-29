@@ -47,15 +47,16 @@ button{padding:.5rem .9rem;border:1px solid var(--bd);border-radius:999px;backgr
 .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#222}
 .body{padding:1rem}h2{margin:0 0 .25rem;font-size:1.15rem}a{color:inherit}h2 a:hover{color:var(--ac)}.tag{font-weight:600;margin:.2rem 0}.body p{margin:.4rem 0}
 .pill{display:inline-block;font-size:.75rem;padding:.1rem .55rem;border-radius:999px;background:var(--ac);color:#fff;margin:0 .3rem .3rem 0}.sep{width:1px;background:var(--bd);margin:0 .25rem}.pill.flag{background:#2b6cb0}.pill.ghost{background:none;color:var(--mut);border:1px solid var(--bd)}.src{font-size:.8rem;color:var(--mut)}
+a.cta{color:var(--ac);font-weight:600;text-decoration:none}a.cta:hover{text-decoration:underline}
 [hidden]{display:none!important}
 </style></head><body>
-<header><h1>AI Made Apps</h1><p>Small web apps that people built with AI in a few days, many on public data. Skate Amsterdam's canals, ride live trains in 3D, walk the Enterprise-D. Proof of how easy it has become to build something remarkable. All in one place.</p>
+<header><h1>AI Made Apps</h1><p>Small web apps that people built with AI in a few days, many on public data. Skate Amsterdam's canals, ride live trains in 3D, walk the Enterprise-D. Proof of how easy it has become to build something remarkable. All in one place. <a class=\"cta\" href=\"https://github.com/mivano/ai-made-apps/issues/new?template=suggest-an-app.md\" rel=\"noopener\">Know another? Suggest it</a>.</p>
 <div class="bar"><input id="q" type="search" placeholder="Search ${apps.length} apps…" aria-label="Search">
 </div><div class="bar" id="fs"><button data-k="scope" data-v="" aria-pressed="true">All</button><button data-k="scope" data-v="netherlands" aria-pressed="false">🇳🇱 Netherlands</button><button data-k="scope" data-v="global" aria-pressed="false">🌍 Global</button><span class="sep"></span><button data-k="cat" data-v="" aria-pressed="true">Any type</button>${cats.map(c => `<button data-k="cat" data-v="${e(c)}" aria-pressed="false">${e(c)}</button>`).join('')}</div></header>
 <main><div class="grid" id="g">
 ${cards}
 </div></main>
-<footer><p class="src">Screenshots and descriptions belong to the respective makers. <a href="https://github.com/mivano/ai-made-apps">Add an app or fix an entry on GitHub</a> · <a href="apps.json">apps.json</a></p></footer>
+<footer><p><a class="cta" href="https://github.com/mivano/ai-made-apps/issues/new?template=suggest-an-app.md" rel="noopener">+ Suggest an app</a></p><p class="src">Screenshots and descriptions belong to the respective makers. <a href="https://github.com/mivano/ai-made-apps">Add an app or fix an entry on GitHub</a> · <a href="apps.json">apps.json</a></p></footer>
 <script>
 const g=document.getElementById('g'),q=document.getElementById('q'),sel={scope:'',cat:''};
 function f(){const t=q.value.toLowerCase();for(const c of g.children)c.hidden=!((!sel.cat||c.dataset.cat===sel.cat)&&(!sel.scope||c.dataset.scope===sel.scope)&&c.dataset.q.includes(t))}

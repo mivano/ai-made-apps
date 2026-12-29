@@ -4,6 +4,10 @@ A showcase of small web apps built with AI (Claude, ChatGPT, ...), many on publi
 
 Every app is one JSON file in [`apps/`](apps). A zero-dependency script turns them into a static site (`dist/`) plus a combined `dist/apps.json`.
 
+## What belongs here
+
+Apps that someone built with AI in hours or days and hosted publicly: a website, game, visualization or data app that **works straight in the browser**. No GitHub clone, no install, no sign-up wall. Portfolios, tutorials and tool directories are out.
+
 ## Add an app
 
 1. Copy any file in `apps/` to `apps/<slug>.json` and fill it in (see [`schema/app.schema.json`](schema/app.schema.json)).
