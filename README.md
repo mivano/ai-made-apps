@@ -1,6 +1,6 @@
-# Vibe Apps NL
+# AI-made apps
 
-A catalog of small, free web apps built with AI (Claude, ChatGPT, ...) on public data, mostly Dutch: live public transport in 3D, skating Amsterdam's canals, cycling through your own street.
+A showcase of small web apps built with AI (Claude, ChatGPT, ...), many on public data. It shows how quickly something remarkable can be built. Each app has a `scope` (`netherlands` or `global`) and a category, which the site offers as filters.
 
 Every app is one JSON file in [`apps/`](apps). A zero-dependency script turns them into a static site (`dist/`) plus a combined `dist/apps.json`.
 
@@ -11,9 +11,9 @@ Every app is one JSON file in [`apps/`](apps). A zero-dependency script turns th
 3. `node scripts/build.mjs` to validate and build; open `dist/index.html`.
 4. Open a PR, or just open an issue using the "Suggest an app" template.
 
-## Deploy (Cloudflare Pages)
+## Deploy
 
-Connect the repo in Cloudflare Pages: build command `node scripts/build.mjs`, output directory `dist`, no framework. Or deploy by hand: `node scripts/build.mjs && npx wrangler pages deploy dist --project-name vibe-apps-nl`.
+Cloudflare Pages, connected to this repo from the Cloudflare dashboard: build command `node scripts/build.mjs`, output directory `dist`, no framework. Every push to `main` redeploys; no GitHub workflow needed.
 
 ## Notes
 

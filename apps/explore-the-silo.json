@@ -7,7 +7,7 @@
     "nl": "Een scroll-gedreven afdaling door alle 144 verdiepingen van Silo 18."
   },
   "description": {
-    "en": "Unofficial fan reference with a scroll-driven descent through the silo, plus small games along the way. Not affiliated with Apple TV+, Apple or Hugh Howey. Not Dutch public data: included as an example of the same build style.",
+    "en": "Unofficial fan reference with a scroll-driven descent through the silo, plus small games along the way. Not affiliated with Apple TV+, Apple or Hugh Howey.",
     "nl": "Onofficiële fanpagina met een scroll-gedreven afdaling door de silo, inclusief minigames."
   },
   "category": "entertainment",
@@ -32,5 +32,6 @@
     "url": null
   },
   "added": "2026-12-29",
-  "status": "active"
+  "status": "active",
+  "scope": "global"
 }
