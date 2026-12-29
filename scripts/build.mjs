@@ -34,11 +34,12 @@ const cards = apps.map(a => {
 }).join('\n');
 const cats = [...new Set(apps.map(a => a.category))];
 writeFileSync('dist/index.html', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var s=localStorage.getItem('theme');document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
 <title>AI Made Apps: a showcase of what you can build in days</title>
 <meta name="description" content="A curated showcase of small web apps built with AI (Claude, ChatGPT and more), many on public Dutch data. ${apps.length} apps and growing.">
 <style>
-:root{color-scheme:light dark;--bg:#fafaf7;--fg:#1b1b1b;--card:#fff;--mut:#666;--ac:#e8590c;--bd:#e3e3dc}
-@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--card:#1b1b1b;--mut:#999;--bd:#2c2c2c}}
+:root{color-scheme:light;--bg:#fafaf7;--fg:#1b1b1b;--card:#fff;--mut:#666;--ac:#e8590c;--bd:#e3e3dc}
+:root[data-theme=dark]{color-scheme:dark;--bg:#111;--fg:#eee;--card:#1b1b1b;--mut:#999;--bd:#2c2c2c}
 *{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
 header,main,footer{max-width:1100px;margin:auto;padding:1rem 1.25rem}h1{font-size:2.2rem;margin:.5rem 0}header p{color:var(--mut);max-width:60ch}
 .bar{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}input{flex:1;min-width:200px;padding:.6rem .8rem;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
@@ -48,9 +49,10 @@ button{padding:.5rem .9rem;border:1px solid var(--bd);border-radius:999px;backgr
 .body{padding:1rem}h2{margin:0 0 .25rem;font-size:1.15rem}a{color:inherit}h2 a:hover{color:var(--ac)}.tag{font-weight:600;margin:.2rem 0}.body p{margin:.4rem 0}
 .pill{display:inline-block;font-size:.75rem;padding:.1rem .55rem;border-radius:999px;background:var(--ac);color:#fff;margin:0 .3rem .3rem 0}.sep{width:1px;background:var(--bd);margin:0 .25rem}.pill.flag{background:#2b6cb0}.pill.ghost{background:none;color:var(--mut);border:1px solid var(--bd)}.src{font-size:.8rem;color:var(--mut)}
 a.cta{color:var(--ac);font-weight:600;text-decoration:none}a.cta:hover{text-decoration:underline}
+#theme{float:right;margin-top:.5rem;font-size:1.1rem;line-height:1;padding:.5rem .7rem}
 [hidden]{display:none!important}
 </style></head><body>
-<header><h1>AI Made Apps</h1><p>Small web apps that people built with AI in a few days, many on public data. Skate Amsterdam's canals, ride live trains in 3D, walk the Enterprise-D. Proof of how easy it has become to build something remarkable. All in one place. <a class=\"cta\" href=\"https://github.com/mivano/ai-made-apps/issues/new?template=suggest-an-app.md\" rel=\"noopener\">Know another? Suggest it</a>.</p>
+<header><button id="theme" aria-label="Toggle dark mode" title="Toggle light/dark"></button><h1>AI Made Apps</h1><p>Small web apps that people built with AI in a few days, many on public data. Skate Amsterdam's canals, ride live trains in 3D, walk the Enterprise-D. Proof of how easy it has become to build something remarkable. All in one place. <a class=\"cta\" href=\"https://github.com/mivano/ai-made-apps/issues/new?template=suggest-an-app.md\" rel=\"noopener\">Know another? Suggest it</a>.</p>
 <div class="bar"><input id="q" type="search" placeholder="Search ${apps.length} apps…" aria-label="Search">
 </div><div class="bar" id="fs"><button data-k="scope" data-v="" aria-pressed="true">All</button><button data-k="scope" data-v="netherlands" aria-pressed="false">🇳🇱 Netherlands</button><button data-k="scope" data-v="global" aria-pressed="false">🌍 Global</button><span class="sep"></span><button data-k="cat" data-v="" aria-pressed="true">Any type</button>${cats.map(c => `<button data-k="cat" data-v="${e(c)}" aria-pressed="false">${e(c)}</button>`).join('')}</div></header>
 <main><div class="grid" id="g">
@@ -58,6 +60,7 @@ ${cards}
 </div></main>
 <footer><p><a class="cta" href="https://github.com/mivano/ai-made-apps/issues/new?template=suggest-an-app.md" rel="noopener">+ Suggest an app</a></p><p class="src">Screenshots and descriptions belong to the respective makers. <a href="https://github.com/mivano/ai-made-apps">Add an app or fix an entry on GitHub</a> · <a href="apps.json">apps.json</a></p></footer>
 <script>
+const tb=document.getElementById('theme'),root=document.documentElement;function ti(){tb.textContent=root.dataset.theme==='dark'?'☀️':'🌙'}ti();tb.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('theme',root.dataset.theme);ti()};
 const g=document.getElementById('g'),q=document.getElementById('q'),sel={scope:'',cat:''};
 function f(){const t=q.value.toLowerCase();for(const c of g.children)c.hidden=!((!sel.cat||c.dataset.cat===sel.cat)&&(!sel.scope||c.dataset.scope===sel.scope)&&c.dataset.q.includes(t))}
 q.oninput=f;document.querySelectorAll('#fs button').forEach(b=>b.onclick=()=>{sel[b.dataset.k]=b.dataset.v;document.querySelectorAll('#fs button').forEach(x=>{if(x.dataset.k===b.dataset.k)x.setAttribute('aria-pressed',x===b)});f()});
