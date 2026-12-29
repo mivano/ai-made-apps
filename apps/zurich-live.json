@@ -1,0 +1,29 @@
+{
+  "slug": "zurich-live",
+  "name": "Zurich, live",
+  "url": "https://heynish.github.io/zurich-live/",
+  "scope": "global",
+  "tagline": {
+    "en": "18 km² of Zurich in 3D, in the weather outside right now.",
+    "nl": "18 km² Zürich in 3D, met het weer van dit moment."
+  },
+  "description": {
+    "en": "A 3D model of 18 km² of Zurich that runs in your browser. Take a ride down Bahnhofstrasse to the lake, then walk, bike or drive through the city yourself, in the weather Zurich is having right now.",
+    "nl": "Een 3D-model van 18 km² Zürich dat in je browser draait. Rijd over de Bahnhofstrasse naar het meer en loop, fiets of rij daarna zelf door de stad, met het weer dat Zürich op dit moment heeft."
+  },
+  "category": "game",
+  "tags": ["3d", "city", "weather", "open-data", "switzerland", "explore"],
+  "region": "Zurich, Switzerland",
+  "languages": ["en"],
+  "data_sources": [
+    { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/copyright", "license": "ODbL", "note": null },
+    { "name": "Open-Meteo", "url": "https://open-meteo.com/", "license": null, "note": "live weather" },
+    { "name": "opendata.swiss", "url": "https://opendata.swiss/en/terms-of-use", "license": null, "note": "terms of use linked from the app" }
+  ],
+  "author": { "name": "Nishant Modi", "url": null },
+  "built_with_ai": { "claimed": true, "tool": "Claude Opus 5.6", "verified": true },
+  "screenshot": "screenshots/zurich-live.jpg",
+  "added": "2026-12-29T22:00:00+01:00",
+  "status": "active",
+  "source": "https://lnkd.in/ezTWd_na"
+}
