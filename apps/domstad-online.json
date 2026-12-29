@@ -17,7 +17,7 @@
     "live-data",
     "utrecht",
     "public-transport",
-    "three.js"
+    "threejs"
   ],
   "region": "Utrecht",
   "languages": [
@@ -55,7 +55,7 @@
     "tool": "Claude Code",
     "verified": true
   },
-  "added": "2026-12-29",
+  "added": "2026-12-29T10:49:15+01:00",
   "status": "active",
   "screenshot": "screenshots/domstad-online.jpg"
 }

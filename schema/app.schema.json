@@ -55,6 +55,7 @@
         "game",
         "transport",
         "entertainment",
+        "data",
         "tool",
         "education",
         "other"
@@ -63,7 +64,8 @@
     "tags": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
       }
     },
     "region": {
@@ -145,7 +147,9 @@
       }
     },
     "added": {
-      "type": "string"
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO datetime; drives the 'newest first' sort"
     },
     "status": {
       "enum": [

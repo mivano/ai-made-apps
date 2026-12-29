@@ -1,0 +1,49 @@
+{
+  "slug": "average-person",
+  "name": "The Average Person",
+  "url": "https://averageperson.eu",
+  "scope": "global",
+  "tagline": {
+    "en": "The typical person in every EU country, drawn from the numbers.",
+    "nl": "De doorsnee inwoner van elk EU-land, getekend uit de cijfers."
+  },
+  "description": {
+    "en": "Pick a country, age, gender and household and see what that typical person earns, how they work, how long they live and what the government spends on them. One statistical standard for 27 countries, all from Eurostat, in all EU languages.",
+    "nl": "Kies land, leeftijd, geslacht en huishouden en zie wat die persoon verdient, werkt, hoe lang die leeft en wat de overheid uitgeeft. Eén statistische standaard voor 27 landen, alles uit Eurostat."
+  },
+  "tags": [
+    "data",
+    "eurostat",
+    "statistics",
+    "eu",
+    "multilingual"
+  ],
+  "region": "European Union",
+  "languages": [
+    "en",
+    "nl",
+    "de",
+    "fr"
+  ],
+  "data_sources": [
+    {
+      "name": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat",
+      "license": null
+    }
+  ],
+  "status": "active",
+  "added": "2026-12-29T14:00:00+01:00",
+  "author": {
+    "name": "Datavizier",
+    "url": "https://datavizier.nl"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "category": "data",
+  "source": "https://datavizier.nl",
+  "screenshot": "screenshots/average-person.jpg"
+}

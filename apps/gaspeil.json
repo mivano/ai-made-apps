@@ -1,0 +1,52 @@
+{
+  "slug": "gaspeil",
+  "name": "Gaspeil",
+  "url": "https://www.gaspeil.nl",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "The Dutch gas storage level, updated daily.",
+    "nl": "De Nederlandse gasvoorraad, elke dag bijgewerkt."
+  },
+  "description": {
+    "en": "A daily monitor of Dutch gas storage: the fill level per storage site, where gas comes from and goes to, LNG tankers on their way, a live ship radar, a winter simulation and a forecast of when storage could run low.",
+    "nl": "Dagelijkse monitor van de Nederlandse gasvoorraad: de vulgraad per opslag, de aanvoer via LNG en pijpleidingen, een live scheepsradar, een wintersimulator en een prognose van wanneer de voorraad leeg dreigt te raken."
+  },
+  "tags": [
+    "data",
+    "energy",
+    "gas",
+    "live-data",
+    "dashboard"
+  ],
+  "region": "Netherlands",
+  "languages": [
+    "nl",
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "GIE AGSI+",
+      "url": "https://agsi.gie.eu",
+      "license": null
+    },
+    {
+      "name": "NED.nl",
+      "url": "https://ned.nl",
+      "license": null
+    }
+  ],
+  "status": "active",
+  "added": "2026-12-29T14:00:00+01:00",
+  "author": {
+    "name": "Datavizier",
+    "url": "https://datavizier.nl"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "category": "data",
+  "source": "https://datavizier.nl",
+  "screenshot": "screenshots/gaspeil.jpg"
+}

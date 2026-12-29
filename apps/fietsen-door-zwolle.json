@@ -25,10 +25,30 @@
   ],
   "data_sources": [
     {
+      "name": "BAG (addresses & buildings)",
+      "url": "https://www.kadaster.nl/zakelijk/registraties/basisregistraties/bag",
+      "license": null
+    },
+    {
+      "name": "BGT (large-scale topography)",
+      "url": "https://www.pdok.nl",
+      "license": null
+    },
+    {
+      "name": "AHN (height map)",
+      "url": "https://www.ahn.nl",
+      "license": null
+    },
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    },
+    {
       "name": "Live weather",
       "url": null,
       "license": null,
-      "note": "provider not verified yet"
+      "note": "provider not verified"
     }
   ],
   "screenshot": "screenshots/fietsen-door-zwolle.jpg",
@@ -41,7 +61,7 @@
     "name": "Joachim Bosman",
     "url": null
   },
-  "added": "2026-12-29",
+  "added": "2026-12-29T10:27:45+01:00",
   "status": "active",
   "scope": "netherlands"
 }

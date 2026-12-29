@@ -1,0 +1,54 @@
+{
+  "slug": "hidden-footprint",
+  "name": "Hidden Footprint",
+  "url": "https://hiddenfootprint.org/nl/",
+  "scope": "global",
+  "tagline": {
+    "en": "How much do countries emit outside their own borders?",
+    "nl": "Hoeveel stoten landen uit in het buitenland?"
+  },
+  "description": {
+    "en": "Climate targets count only emissions inside a country's borders. This site shows the climate footprint of every EU country and the UK next to the official figure, with the range between Eurostat, OECD and national sources. Available in 22 languages.",
+    "nl": "Klimaatdoelen tellen alleen de uitstoot binnen de eigen grenzen. Hidden Footprint toont per EU-land en het VK de klimaatvoetafdruk naast het officiële cijfer, in 22 talen."
+  },
+  "tags": [
+    "data",
+    "climate",
+    "emissions",
+    "eu",
+    "multilingual"
+  ],
+  "region": "EU and UK",
+  "languages": [
+    "en",
+    "nl",
+    "de",
+    "fr"
+  ],
+  "data_sources": [
+    {
+      "name": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat",
+      "license": null
+    },
+    {
+      "name": "OECD",
+      "url": "https://www.oecd.org",
+      "license": null
+    }
+  ],
+  "status": "active",
+  "added": "2026-12-29T14:00:00+01:00",
+  "author": {
+    "name": "Datavizier",
+    "url": "https://datavizier.nl"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "category": "data",
+  "source": "https://datavizier.nl",
+  "screenshot": "screenshots/hidden-footprint.jpg"
+}

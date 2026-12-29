@@ -1,0 +1,50 @@
+{
+  "slug": "staat-van",
+  "name": "Staat van",
+  "url": "https://staatvan.nl",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "How is your municipality, district or neighbourhood doing?",
+    "nl": "Hoe staat jouw gemeente, wijk of buurt ervoor?"
+  },
+  "description": {
+    "en": "Look up any Dutch municipality, district or neighbourhood and see how it does on safety, income, housing and population, with trends, comparisons between areas and a monthly mail with the most striking figures.",
+    "nl": "Zoek een gemeente, wijk of buurt en zie hoe die ervoor staat: veiligheid, inkomen, wonen en bevolking. Met trends, vergelijkingen tussen gebieden en elke maand de opvallendste cijfers per mail."
+  },
+  "tags": [
+    "data",
+    "neighbourhoods",
+    "statistics",
+    "cbs"
+  ],
+  "region": "Netherlands",
+  "languages": [
+    "nl"
+  ],
+  "data_sources": [
+    {
+      "name": "Politie (police.nl)",
+      "url": "https://data.politie.nl",
+      "license": null
+    },
+    {
+      "name": "CBS",
+      "url": "https://www.cbs.nl",
+      "license": null
+    }
+  ],
+  "status": "active",
+  "added": "2026-12-29T14:00:00+01:00",
+  "author": {
+    "name": "Datavizier",
+    "url": "https://datavizier.nl"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "category": "data",
+  "source": "https://datavizier.nl",
+  "screenshot": "screenshots/staat-van.jpg"
+}

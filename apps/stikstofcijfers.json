@@ -1,0 +1,40 @@
+{
+  "slug": "stikstofcijfers",
+  "name": "Stikstofcijfers",
+  "url": "https://stikstofcijfers.nl",
+  "scope": "global",
+  "tagline": {
+    "en": "How well do EU countries report their nitrogen data?",
+    "nl": "Hoe goed rapporteren de EU-landen hun stikstofdata?"
+  },
+  "description": {
+    "en": "Compares how well the 27 EU countries measure and publish their nitrogen emissions, graded A+ to F. Each country gets a file with source, measurement year and the distance to the 2030 ceiling.",
+    "nl": "Vergelijkt hoe goed de 27 EU-landen hun stikstofuitstoot meten en publiceren, met een graad van A+ tot F. Per land een dossier met bron, meetjaar en de afstand tot het plafond voor 2030."
+  },
+  "tags": [
+    "data",
+    "nitrogen",
+    "eu",
+    "environment"
+  ],
+  "region": "European Union",
+  "languages": [
+    "nl",
+    "en"
+  ],
+  "data_sources": [],
+  "status": "active",
+  "added": "2026-12-29T14:00:00+01:00",
+  "author": {
+    "name": "Datavizier",
+    "url": "https://datavizier.nl"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "category": "data",
+  "source": "https://datavizier.nl",
+  "screenshot": "screenshots/stikstofcijfers.jpg"
+}

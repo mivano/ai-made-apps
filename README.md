@@ -23,3 +23,13 @@ Cloudflare, connected to this repo from the dashboard (Workers & Pages → Creat
 
 - `built_with_ai.verified: false` means the AI claim comes from the maker's public posts and has not been confirmed.
 - Screenshots are small captures of the live apps, shown for discovery with a link to the maker. Makers can ask for removal via an issue.
+
+## What the build produces
+
+`node scripts/build.mjs` validates every entry and writes `dist/`:
+- `index.html`: filterable, sortable grid. Filters, sort and search live in the URL (`/?scope=netherlands&cat=data&tag=3d&sort=az&lang=nl`), so any view can be linked.
+- `apps/<slug>/`: one page per app with its own title, description and share image (Open Graph, Twitter card, JSON-LD).
+- `apps.json` (all data), `feed.xml` (Atom feed of new apps), `sitemap.xml`, `robots.txt`.
+- The UI follows the browser language (Dutch or English) and has an NL/EN switch. Each entry stores both languages (`tagline.nl`, `description.nl`).
+
+`node scripts/og-image.mjs` regenerates the 1200x630 share image (`assets/og.jpg`) from the screenshots.
