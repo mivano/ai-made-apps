@@ -8,8 +8,8 @@
     "nl": "Maak een ronde door Barcelona: de hele stad in 3D."
   },
   "description": {
-    "en": "Explore the whole of Barcelona in 3D in your browser: on foot, by bike, by car, as a pigeon, or by metro and bus on the real timetable.",
-    "nl": "Verken heel Barcelona in 3D in je browser: te voet, op de fiets, met de auto, als duif, of met metro en bus op de echte dienstregeling."
+    "en": "Barcelona's public data turned into an open-world game: ride a red Bicing bike down La Rambla, catch the metro on its real timetable, walk, drive, or fly as a pigeon. 127 landmarks have their own models. Desktop only. The code is open source.",
+    "nl": "De openbare data van Barcelona als open-wereldspel: fiets over La Rambla op een Bicing, pak de metro op de echte dienstregeling, loop, rij of vlieg als duif. 127 bezienswaardigheden hebben een eigen model. Alleen op desktop. De code is open source."
   },
   "category": "game",
   "tags": [
@@ -26,15 +26,29 @@
   ],
   "data_sources": [
     {
-      "name": "Public transport timetable",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    },
+    {
+      "name": "Open Data BCN (Ajuntament de Barcelona)",
+      "url": "https://opendata-ajuntament.barcelona.cat",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Spanish Cadastre",
       "url": null,
-      "license": null,
-      "note": "provider not verified"
+      "license": null
+    },
+    {
+      "name": "ICGC LiDAR",
+      "url": null,
+      "license": null
     }
   ],
   "author": {
-    "name": null,
-    "url": null
+    "name": "Jan Carbonell",
+    "url": "https://jcarbonell.com"
   },
   "built_with_ai": {
     "claimed": true,
@@ -44,5 +58,5 @@
   "screenshot": "screenshots/volta-barcelona.jpg",
   "added": "2026-12-29T13:24:40+01:00",
   "status": "active",
-  "source": "https://tourbarcelona.live"
+  "source": "https://github.com/jcllobet/volta"
 }

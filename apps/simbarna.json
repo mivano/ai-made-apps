@@ -1,0 +1,48 @@
+{
+  "slug": "simbarna",
+  "name": "SimBarna",
+  "url": "https://simbarna.com",
+  "scope": "global",
+  "tagline": {
+    "en": "Ride through Barcelona by scooter, bike, on foot or in a Fiat 500.",
+    "nl": "Rij door Barcelona op een scooter, fiets, te voet of in een Fiat 500."
+  },
+  "description": {
+    "en": "A browser game where you roam Barcelona between the ring roads and down to the beaches: electric scooter, bike, on foot or in a Fiat 500, plus a silly zombie mode. Trams and buses follow a snapshot of the real timetables. Built in two days.",
+    "nl": "Een browsergame waarin je door Barcelona rijdt, tussen de ringwegen en tot aan de stranden: elektrische scooter, fiets, te voet of in een Fiat 500, plus een gekke zombiemodus. Trams en bussen volgen een momentopname van de echte dienstregeling. In twee dagen gebouwd."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "barcelona",
+    "bike",
+    "scooter",
+    "spain"
+  ],
+  "region": "Barcelona (Spain)",
+  "languages": [
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "Public data (credits in game)",
+      "url": null,
+      "license": null,
+      "note": "real timetable snapshot; providers named in the game credits"
+    }
+  ],
+  "author": {
+    "name": "theletterf",
+    "url": null
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "Claude and GPT (free subscriptions)",
+    "verified": true
+  },
+  "screenshot": "screenshots/simbarna.jpg",
+  "added": "2026-12-29T13:34:46+01:00",
+  "status": "active",
+  "source": "https://news.ycombinator.com/item?id=51027485"
+}
