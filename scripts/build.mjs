@@ -26,8 +26,8 @@ const cards = apps.map(a => {
   const host = new URL(a.url).host;
   const srcs = (a.data_sources || []).map(s => s.name).join(', ');
   return `<article class="card" data-cat="${e(a.category)}" data-scope="${a.scope}" data-q="${e([a.name, a.tagline.en, a.tagline.nl, ...(a.tags || []), a.region].join(' ').toLowerCase())}">
-  <a href="${e(a.url)}" rel="noopener" target="_blank">${a.screenshot ? `<img loading="lazy" src="${e(a.screenshot)}" alt="Screenshot of ${e(a.name)}">` : ''}</a>
-  <div class="body"><h2><a href="${e(a.url)}" rel="noopener" target="_blank">${e(a.name)}</a></h2>
+  <a href="${e(a.url)}" data-slug="${e(a.slug)}" rel="noopener" target="_blank">${a.screenshot ? `<img loading="lazy" src="${e(a.screenshot)}" alt="Screenshot of ${e(a.name)}">` : ''}</a>
+  <div class="body"><h2><a href="${e(a.url)}" data-slug="${e(a.slug)}" rel="noopener" target="_blank">${e(a.name)}</a></h2>
   <p class="tag">${e(a.tagline.en)}</p><p>${e(a.description.en)}</p>
   <p class="meta"><span class="pill flag">${a.scope === 'netherlands' ? '🇳🇱 Netherlands' : '🌍 Global'}</span><span class="pill">${e(a.category)}</span>${a.region ? `<span class="pill">${e(a.region)}</span>` : ''}${(a.tags || []).map(t => `<span class="pill ghost">#${e(t)}</span>`).join('')}</p>
   ${srcs ? `<p class="src">Data: ${e(srcs)}</p>` : ''}<p class="src">${e(host)}</p></div></article>`;
@@ -64,6 +64,7 @@ ${cards}
 </div></main>
 <footer><p><a class="cta" href="https://github.com/mivano/ai-made-apps/issues/new?template=suggest-an-app.md" rel="noopener">+ Suggest an app</a></p><p class="src">Screenshots and descriptions belong to the respective makers. <a href="https://github.com/mivano/ai-made-apps">Add an app or fix an entry on GitHub</a> · <a href="apps.json">apps.json</a></p></footer>
 <script>
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-slug]');if(a&&navigator.sendBeacon)navigator.sendBeacon('/api/click',JSON.stringify({slug:a.dataset.slug}))});
 const tb=document.getElementById('theme'),root=document.documentElement;function ti(){tb.textContent=root.dataset.theme==='dark'?'☀️':'🌙'}ti();tb.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('theme',root.dataset.theme);ti()};
 const g=document.getElementById('g'),q=document.getElementById('q'),sel={scope:'',cat:''};
 function f(){const t=q.value.toLowerCase();for(const c of g.children)c.hidden=!((!sel.cat||c.dataset.cat===sel.cat)&&(!sel.scope||c.dataset.scope===sel.scope)&&c.dataset.q.includes(t))}
