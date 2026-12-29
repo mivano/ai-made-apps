@@ -1,0 +1,48 @@
+{
+  "slug": "volta-barcelona",
+  "name": "Volta (Tour Barcelona)",
+  "url": "https://tourbarcelona.live",
+  "scope": "global",
+  "tagline": {
+    "en": "Take a turn round Barcelona: the whole city in 3D.",
+    "nl": "Maak een ronde door Barcelona: de hele stad in 3D."
+  },
+  "description": {
+    "en": "Explore the whole of Barcelona in 3D in your browser: on foot, by bike, by car, as a pigeon, or by metro and bus on the real timetable.",
+    "nl": "Verken heel Barcelona in 3D in je browser: te voet, op de fiets, met de auto, als duif, of met metro en bus op de echte dienstregeling."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "barcelona",
+    "public-transport",
+    "bike",
+    "spain"
+  ],
+  "region": "Barcelona (Spain)",
+  "languages": [
+    "en",
+    "ca"
+  ],
+  "data_sources": [
+    {
+      "name": "Public transport timetable",
+      "url": null,
+      "license": null,
+      "note": "provider not verified"
+    }
+  ],
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "screenshot": "screenshots/volta-barcelona.jpg",
+  "added": "2026-12-29T13:24:40+01:00",
+  "status": "active",
+  "source": "https://tourbarcelona.live"
+}
