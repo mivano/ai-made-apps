@@ -1,0 +1,29 @@
+{
+  "slug": "politieke-club",
+  "name": "Politieke club",
+  "url": "https://politieke.club/",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "Dutch politics in facts, with sources and no voting advice.",
+    "nl": "De Nederlandse politiek in feiten, met bronnen en zonder stemadvies."
+  },
+  "description": {
+    "en": "Search election programmes for the 2027 Provinciale Staten elections per province, with literal quotes, and see who sits in the Tweede Kamer and the cabinet, how parties voted on motions, and how many members and how much money each party has. Every fact links to its source. It also offers a free, read-only MCP server so AI assistants can query the data.",
+    "nl": "Zoek in verkiezingsprogramma's voor de Provinciale Statenverkiezingen van 2027 per provincie, met letterlijke citaten, en zie wie er in de Kamers en het kabinet zitten, hoe partijen stemden over moties en hoeveel leden en geld partijen hebben. Elk feit verwijst naar zijn bron. Er is ook een gratis, alleen-lezen MCP-server zodat AI-assistenten de data kunnen bevragen."
+  },
+  "category": "data",
+  "tags": ["politics", "elections", "open-data", "mcp", "search"],
+  "region": "Netherlands",
+  "languages": ["nl"],
+  "data_sources": [
+    { "name": "Kiesraad", "url": "https://www.kiesraad.nl/", "license": null, "note": null },
+    { "name": "Tweede Kamer open data", "url": "https://opendata.tweedekamer.nl/", "license": null, "note": null },
+    { "name": "Parties' election programmes", "url": null, "license": null, "note": "quoted literally" }
+  ],
+  "author": { "name": "Politieke club", "url": "https://politieke.club/" },
+  "built_with_ai": { "claimed": true, "tool": "Claude, Cursor", "verified": false },
+  "screenshot": "screenshots/politieke-club.jpg",
+  "added": "2026-12-29T20:00:00+01:00",
+  "status": "active",
+  "source": "https://github.com/mivano/ai-made-apps/issues/2"
+}

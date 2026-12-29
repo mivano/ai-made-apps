@@ -1,0 +1,29 @@
+{
+  "slug": "dronewatch-3d-dronekaart",
+  "name": "3D Dronekaart (Dronewatch)",
+  "url": "https://www.dronewatch.nl/3d-dronekaart/",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "A 3D map of Dutch drone airspace, with live aircraft.",
+    "nl": "Een 3D-kaart van het Nederlandse drone-luchtruim, met live vliegtuigen."
+  },
+  "description": {
+    "en": "An interactive 3D map that helps drone pilots understand airspace restrictions before a flight. It combines the official drone zones, Natura 2000 nature areas, 3D buildings, safety buffers along motorways and railways, and live ADS-B aircraft tracking, so altitude limits are easier to grasp than on a flat map.",
+    "nl": "Een interactieve 3D-kaart die dronepiloten helpt het luchtruim te begrijpen voordat ze vliegen. Hij combineert de officiële dronezones, Natura 2000-gebieden, 3D-gebouwen, veiligheidszones langs snelwegen en spoor en live ADS-B-vliegtuigdata, zodat hoogtebeperkingen beter te begrijpen zijn dan op een platte kaart."
+  },
+  "category": "data",
+  "tags": ["3d", "drones", "airspace", "map", "adsb", "nature"],
+  "region": "Netherlands",
+  "languages": ["nl"],
+  "data_sources": [
+    { "name": "Dutch UAS geographical zones", "url": null, "license": null, "note": "official drone zones" },
+    { "name": "Natura 2000", "url": null, "license": null, "note": "protected nature areas" },
+    { "name": "adsb.lol", "url": "https://adsb.lol/", "license": null, "note": "live aircraft positions" }
+  ],
+  "author": { "name": "Wiebe de Jager (Dronewatch)", "url": "https://www.linkedin.com/in/wiebedejager/" },
+  "built_with_ai": { "claimed": true, "tool": "OpenAI Codex (ChatGPT)", "verified": true },
+  "screenshot": "screenshots/dronewatch-3d-dronekaart.jpg",
+  "added": "2026-12-29T20:00:01+01:00",
+  "status": "active",
+  "source": "https://github.com/mivano/ai-made-apps/issues/1"
+}
