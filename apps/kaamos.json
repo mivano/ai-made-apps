@@ -1,0 +1,48 @@
+{
+  "slug": "kaamos",
+  "name": "Kaamos",
+  "url": "https://kaamos.online",
+  "scope": "global",
+  "tagline": {
+    "en": "A virtual winter playground in Finnish Lapland.",
+    "nl": "Een virtuele winterspeeltuin in Fins Lapland."
+  },
+  "description": {
+    "en": "An open-world winter game set in Ylläs, Finnish Lapland. Go snowmobiling, ski downhill or cross-country, ride a gondola, rent a fatbike, hop on a reindeer, compete on leaderboards or have a multiplayer snowball fight with cannons on snowmobiles. The world is based on real elevation, road, building, lake, river and ski trail data. It grew out of a small snowmobile game built as an experiment.",
+    "nl": "Een open-wereldspel in Ylläs, Fins Lapland: sneeuwscooter rijden, skiën, met de gondel omhoog, fatbiken, op een rendier rijden, leaderboards en een multiplayer-sneeuwballengevecht. De wereld is gebaseerd op echte hoogte-, weg-, gebouw- en pistedata."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "multiplayer",
+    "finland",
+    "winter",
+    "open-world"
+  ],
+  "region": "Ylläs, Finnish Lapland",
+  "languages": [
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "Real geographic data of Ylläs (elevation, roads, buildings, lakes, rivers, ski slopes and trails)",
+      "url": null,
+      "license": null,
+      "note": "providers not named"
+    }
+  ],
+  "author": {
+    "name": "Terho Antila",
+    "url": null
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "OpenAI Codex (GPT-6.3 Astra)",
+    "verified": true
+  },
+  "screenshot": "screenshots/kaamos.jpg",
+  "added": "2026-12-29T13:32:12+01:00",
+  "status": "active",
+  "source": "https://lnkd.in/p/eJjEXQEi"
+}
