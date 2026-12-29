@@ -37,6 +37,10 @@ writeFileSync('dist/index.html', `<!doctype html><html lang="en"><head><meta cha
 <script>(function(){var s=localStorage.getItem('theme');document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
 <title>AI Made Apps: a showcase of what you can build in days</title>
 <meta name="description" content="A curated showcase of small web apps built with AI (Claude, ChatGPT and more), many on public Dutch data. ${apps.length} apps and growing.">
+<link rel="canonical" href="https://aimadeapps.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aimadeapps.com/"><meta property="og:title" content="AI Made Apps">
+<meta property="og:description" content="Small web apps people built with AI in a few days, many on public Dutch data.">
+<meta property="og:image" content="https://aimadeapps.com/screenshots/amsterdam-schaatsen.jpg"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{color-scheme:light;--bg:#fafaf7;--fg:#1b1b1b;--card:#fff;--mut:#666;--ac:#e8590c;--bd:#e3e3dc}
 :root[data-theme=dark]{color-scheme:dark;--bg:#111;--fg:#eee;--card:#1b1b1b;--mut:#999;--bd:#2c2c2c}
@@ -65,4 +69,6 @@ const g=document.getElementById('g'),q=document.getElementById('q'),sel={scope:'
 function f(){const t=q.value.toLowerCase();for(const c of g.children)c.hidden=!((!sel.cat||c.dataset.cat===sel.cat)&&(!sel.scope||c.dataset.scope===sel.scope)&&c.dataset.q.includes(t))}
 q.oninput=f;document.querySelectorAll('#fs button').forEach(b=>b.onclick=()=>{sel[b.dataset.k]=b.dataset.v;document.querySelectorAll('#fs button').forEach(x=>{if(x.dataset.k===b.dataset.k)x.setAttribute('aria-pressed',x===b)});f()});
 </script></body></html>`);
+writeFileSync('dist/robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://aimadeapps.com/sitemap.xml\n');
+writeFileSync('dist/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://aimadeapps.com/</loc></url></urlset>');
 console.log(`built ${apps.length} apps -> dist/`);
