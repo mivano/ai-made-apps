@@ -7,8 +7,8 @@ body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;backgr
 a{color:inherit}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem;z-index:10}
 :focus-visible{outline:3px solid var(--ac);outline-offset:2px;border-radius:6px}
-header.top,main,footer{max-width:1180px;margin:auto;padding:1rem 1.25rem}
-header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+main,footer{max-width:1180px;margin:auto;padding:1rem 1.25rem}
+header.top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem max(1.25rem,calc((100% - 1180px)/2 + 1.25rem));background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
 .brand{font-weight:800;text-decoration:none;font-size:1.05rem}
 .tools{display:flex;gap:.5rem;align-items:center}
 .langs{display:flex;border:1px solid var(--bd);border-radius:999px;overflow:hidden;background:var(--card)}
@@ -29,7 +29,7 @@ input[type=search]{flex:1;min-width:220px}
 .status{color:var(--mut);font-size:.9rem;gap:1rem}
 .chip{display:inline-flex;gap:.4rem;align-items:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.25rem;align-items:stretch}
-.card{perspective:1400px;display:flex}
+.card{perspective:1400px;display:flex;scroll-margin-top:5rem}
 .flip{flex:1;display:grid;transition:transform .55s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
 .card.flipped .flip{transform:rotateY(180deg)}
 .face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}

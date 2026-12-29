@@ -37,7 +37,7 @@
     var k = b.dataset.fk, v = b.dataset.fv;
     st[k] = (st[k] === v && v !== '') ? '' : v;
     render(true);
-    if (b.closest('.card')) window.scrollTo({ top: $('.controls').offsetTop - 8, behavior: 'smooth' });
+    if (b.closest('.card')) window.scrollTo({ top: $('.controls').offsetTop - 70, behavior: 'smooth' });
   });
   q.addEventListener('input', function () { st.q = q.value; render(true); });
   sortSel.addEventListener('change', function () { st.sort = sortSel.value; render(true); });
