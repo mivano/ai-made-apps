@@ -1,0 +1,58 @@
+{
+  "slug": "instant-gent",
+  "name": "Instant Gent",
+  "url": "https://instantgent.be/en/",
+  "scope": "global",
+  "tagline": {
+    "en": "All of Ghent in 3D, on foot, by bike or on horseback.",
+    "nl": "Heel Gent in 3D, te voet, te fiets of te paard."
+  },
+  "description": {
+    "en": "A free 3D browser game of Ghent: about 40,000 buildings at their real height, four quests against the clock, plus a virtual tour, VR version and iOS app. Vibe-coded by Wouter and Julia.",
+    "nl": "Een gratis 3D-spel van Gent met ongeveer 40.000 gebouwen op hun echte hoogte, quests tegen de klok, virtuele rondleiding en VR."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "ghent",
+    "belgium",
+    "vr"
+  ],
+  "region": "Ghent (Belgium)",
+  "languages": [
+    "en",
+    "nl",
+    "fr",
+    "es"
+  ],
+  "data_sources": [
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    },
+    {
+      "name": "Mapillary",
+      "url": "https://www.mapillary.com",
+      "license": null
+    },
+    {
+      "name": "Gent Open Data",
+      "url": "https://data.stad.gent/explore/",
+      "license": null
+    }
+  ],
+  "author": {
+    "name": "Wouter & Julia",
+    "url": "https://woutersmet.com/"
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "Claude Opus + OpenAI",
+    "verified": true
+  },
+  "added": "2026-12-29",
+  "status": "active",
+  "screenshot": "screenshots/instant-gent.jpg"
+}

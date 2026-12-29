@@ -1,0 +1,61 @@
+{
+  "slug": "domstad-online",
+  "name": "Domstad.online",
+  "url": "https://domstad.online/",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "Utrecht in low-poly 3D with live buses, trams and trains.",
+    "nl": "Utrecht in low-poly 3D met live bussen, trams en treinen."
+  },
+  "description": {
+    "en": "A low-poly 3D map of Utrecht and surroundings (20 km square). Vehicles move on their live positions, with departures per stop, day and night, and a ride-along driver's view. Claude wrote the code; the maker steered and tested.",
+    "nl": "Een low-poly 3D-kaart van Utrecht met alle bussen, trams en treinen op hun live positie, vertrektijden per halte en de stad bij dag en nacht."
+  },
+  "category": "transport",
+  "tags": [
+    "3d",
+    "live-data",
+    "utrecht",
+    "public-transport",
+    "three.js"
+  ],
+  "region": "Utrecht",
+  "languages": [
+    "nl"
+  ],
+  "data_sources": [
+    {
+      "name": "3DBAG",
+      "url": "https://3dbag.nl",
+      "license": null
+    },
+    {
+      "name": "PDOK BGT",
+      "url": "https://www.pdok.nl",
+      "license": null
+    },
+    {
+      "name": "AHN elevation",
+      "url": "https://www.ahn.nl",
+      "license": null
+    },
+    {
+      "name": "NDOV / OVapi / NS live feeds",
+      "url": null,
+      "license": null
+    }
+  ],
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "source": "https://news.ycombinator.com/item?id=50918942",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "Claude Code",
+    "verified": true
+  },
+  "added": "2026-12-29",
+  "status": "active",
+  "screenshot": "screenshots/domstad-online.jpg"
+}

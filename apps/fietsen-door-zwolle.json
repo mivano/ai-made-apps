@@ -35,10 +35,10 @@
   "built_with_ai": {
     "claimed": true,
     "tool": null,
-    "verified": false
+    "verified": true
   },
   "author": {
-    "name": null,
+    "name": "Joachim Bosman",
     "url": null
   },
   "added": "2026-12-29",

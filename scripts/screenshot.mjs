@@ -14,6 +14,7 @@ for (const a of apps) {
       await page.getByRole('button', { name: t, exact: true }).first().click({ timeout: 500 }).catch(() => {});
     }
     await page.waitForTimeout(Number(process.env.WAIT||9000)); // let 3D scenes / data load
+    await page.keyboard.press('Escape').catch(() => {}); await page.waitForTimeout(800);
     await page.screenshot({ path: `screenshots/${a.slug}.jpg`, type: 'jpeg', quality: 80, timeout: 120000 });
     console.log('ok', a.slug);
   } catch (e) { console.log('FAIL', a.slug, e.message); }

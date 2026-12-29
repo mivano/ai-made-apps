@@ -1,0 +1,50 @@
+{
+  "slug": "pocket-city",
+  "name": "Pocket City",
+  "url": "https://april-zhu.com/pocketcity",
+  "scope": "global",
+  "tagline": {
+    "en": "Hand-drawn miniature cities you can turn and explore.",
+    "nl": "Handgetekende miniatuurstadjes die je kunt draaien en verkennen."
+  },
+  "description": {
+    "en": "Tiny hand-drawn 3D city blocks with seasons and special scenes, for Amsterdam (Reguliersgracht x Keizersgracht, built from OpenStreetMap and 3DBAG), Shanghai, Singapore and more. Includes a free skill that makes a Pocket City of any place.",
+    "nl": "Miniatuurstadjes van onder meer Amsterdam, Shanghai en Singapore, met seizoenen en speciale scenes."
+  },
+  "category": "entertainment",
+  "tags": [
+    "3d",
+    "amsterdam",
+    "miniature",
+    "openstreetmap"
+  ],
+  "region": null,
+  "languages": [
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    },
+    {
+      "name": "3DBAG (Amsterdam)",
+      "url": "https://3dbag.nl",
+      "license": null
+    }
+  ],
+  "author": {
+    "name": "April Zhu",
+    "url": "https://april-zhu.com"
+  },
+  "source": "https://www.thijsrutgers.nl/claude-fable-5-2-prompts/",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "added": "2026-12-29",
+  "status": "active",
+  "screenshot": "screenshots/pocket-city.jpg"
+}

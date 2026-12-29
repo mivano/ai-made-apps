@@ -1,0 +1,40 @@
+{
+  "slug": "starry-nightrider",
+  "name": "Starry Nightrider",
+  "url": "https://starrynightrider.com/",
+  "scope": "global",
+  "tagline": {
+    "en": "Ride a bike through Van Gogh's The Starry Night.",
+    "nl": "Fiets door Van Goghs De Sterrennacht."
+  },
+  "description": {
+    "en": "A 3D browser game set inside Van Gogh's 1889 painting: collect orbs, glide over the village and follow the star to the steeple. Has VR support and a leaderboard.",
+    "nl": "Een 3D-browserspel in het schilderij van Van Gogh: verzamel orbs en volg de ster naar de kerktoren."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "art",
+    "van-gogh",
+    "vr"
+  ],
+  "region": null,
+  "languages": [
+    "en"
+  ],
+  "data_sources": [],
+  "author": {
+    "name": "@ebbyamir",
+    "url": null
+  },
+  "source": "https://www.thijsrutgers.nl/claude-fable-5-2-prompts/",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "added": "2026-12-29",
+  "status": "active",
+  "screenshot": "screenshots/starry-nightrider.jpg"
+}
