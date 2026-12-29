@@ -1,4 +1,4 @@
-# AI-made apps
+# AI Made Apps
 
 A showcase of small web apps built with AI (Claude, ChatGPT, ...), many on public data. It shows how quickly something remarkable can be built. Each app has a `scope` (`netherlands` or `global`) and a category, which the site offers as filters.
 
