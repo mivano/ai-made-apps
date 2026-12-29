@@ -1,0 +1,36 @@
+{
+  "slug": "explore-the-silo",
+  "name": "Explore the Silo",
+  "url": "https://www.explorethesilo.com",
+  "tagline": {
+    "en": "A scroll-driven descent through all 144 levels of Silo 18.",
+    "nl": "Een scroll-gedreven afdaling door alle 144 verdiepingen van Silo 18."
+  },
+  "description": {
+    "en": "Unofficial fan reference with a scroll-driven descent through the silo, plus small games along the way. Not affiliated with Apple TV+, Apple or Hugh Howey. Not Dutch public data: included as an example of the same build style.",
+    "nl": "Onofficiële fanpagina met een scroll-gedreven afdaling door de silo, inclusief minigames."
+  },
+  "category": "entertainment",
+  "tags": [
+    "fan-project",
+    "scrollytelling",
+    "silo"
+  ],
+  "region": null,
+  "languages": [
+    "en"
+  ],
+  "data_sources": [],
+  "screenshot": "screenshots/explore-the-silo.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}

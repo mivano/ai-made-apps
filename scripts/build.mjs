@@ -1,0 +1,62 @@
+// Validates apps/*.json and generates a static site in dist/. No dependencies.
+import { readdirSync, readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync } from 'node:fs';
+const CATS = ['game', 'transport', 'entertainment', 'tool', 'education', 'other'];
+const apps = readdirSync('apps').filter(f => f.endsWith('.json')).map(f => ({ f, ...JSON.parse(readFileSync(`apps/${f}`, 'utf8')) }));
+let bad = 0;
+for (const a of apps) {
+  const err = [];
+  if (a.f !== `${a.slug}.json`) err.push('filename must equal slug');
+  for (const k of ['slug', 'name', 'url', 'category']) if (!a[k]) err.push(`missing ${k}`);
+  for (const k of ['tagline', 'description']) if (!a[k]?.en) err.push(`missing ${k}.en`);
+  if (a.url && !/^https:\/\//.test(a.url)) err.push('url must be https');
+  if (!CATS.includes(a.category)) err.push(`category must be one of ${CATS}`);
+  if (a.screenshot && !existsSync(a.screenshot)) err.push(`screenshot not found: ${a.screenshot}`);
+  if (err.length) { bad++; console.error(`✗ ${a.f}: ${err.join('; ')}`); }
+}
+if (bad) process.exit(1);
+apps.sort((a, b) => a.name.localeCompare(b.name));
+const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+rmSync('dist', { recursive: true, force: true });
+mkdirSync('dist/screenshots', { recursive: true });
+if (existsSync('screenshots')) cpSync('screenshots', 'dist/screenshots', { recursive: true });
+writeFileSync('dist/apps.json', JSON.stringify(apps.map(({ f, ...a }) => a), null, 2));
+const cards = apps.map(a => {
+  const host = new URL(a.url).host;
+  const srcs = (a.data_sources || []).map(s => s.name).join(', ');
+  return `<article class="card" data-cat="${e(a.category)}" data-q="${e([a.name, a.tagline.en, a.tagline.nl, ...(a.tags || []), a.region].join(' ').toLowerCase())}">
+  <a href="${e(a.url)}" rel="noopener" target="_blank">${a.screenshot ? `<img loading="lazy" src="${e(a.screenshot)}" alt="Screenshot of ${e(a.name)}">` : ''}</a>
+  <div class="body"><h2><a href="${e(a.url)}" rel="noopener" target="_blank">${e(a.name)}</a></h2>
+  <p class="tag">${e(a.tagline.en)}</p><p>${e(a.description.en)}</p>
+  <p class="meta"><span class="pill">${e(a.category)}</span>${a.region ? `<span class="pill">${e(a.region)}</span>` : ''}${(a.tags || []).map(t => `<span class="pill ghost">#${e(t)}</span>`).join('')}</p>
+  ${srcs ? `<p class="src">Data: ${e(srcs)}</p>` : ''}<p class="src">${e(host)}</p></div></article>`;
+}).join('\n');
+const cats = [...new Set(apps.map(a => a.category))];
+writeFileSync('dist/index.html', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vibe Apps NL: a catalog of AI-built Dutch web apps</title>
+<meta name="description" content="A curated catalog of small, free web apps built with AI using public Dutch data. ${apps.length} apps and growing.">
+<style>
+:root{color-scheme:light dark;--bg:#fafaf7;--fg:#1b1b1b;--card:#fff;--mut:#666;--ac:#e8590c;--bd:#e3e3dc}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--card:#1b1b1b;--mut:#999;--bd:#2c2c2c}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header,main,footer{max-width:1100px;margin:auto;padding:1rem 1.25rem}h1{font-size:2.2rem;margin:.5rem 0}header p{color:var(--mut);max-width:60ch}
+.bar{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}input{flex:1;min-width:200px;padding:.6rem .8rem;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+button{padding:.5rem .9rem;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--fg);cursor:pointer;font:inherit}button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#222}
+.body{padding:1rem}h2{margin:0 0 .25rem;font-size:1.15rem}a{color:inherit}h2 a:hover{color:var(--ac)}.tag{font-weight:600;margin:.2rem 0}.body p{margin:.4rem 0}
+.pill{display:inline-block;font-size:.75rem;padding:.1rem .55rem;border-radius:999px;background:var(--ac);color:#fff;margin:0 .3rem .3rem 0}.pill.ghost{background:none;color:var(--mut);border:1px solid var(--bd)}.src{font-size:.8rem;color:var(--mut)}
+[hidden]{display:none!important}
+</style></head><body>
+<header><h1>Vibe Apps NL</h1><p>Small, free web apps built with AI on public (mostly Dutch) data. Skate Amsterdam's canals, ride live trains in 3D, cycle through your own street. Collected in one place.</p>
+<div class="bar"><input id="q" type="search" placeholder="Search ${apps.length} apps…" aria-label="Search">
+<button data-c="" aria-pressed="true">All</button>${cats.map(c => `<button data-c="${e(c)}" aria-pressed="false">${e(c)}</button>`).join('')}</div></header>
+<main><div class="grid" id="g">
+${cards}
+</div></main>
+<footer><p class="src">Screenshots and descriptions belong to the respective makers. <a href="https://github.com/mivano/vibe-apps-nl">Add an app or fix an entry on GitHub</a> · <a href="apps.json">apps.json</a></p></footer>
+<script>
+const g=document.getElementById('g'),q=document.getElementById('q');let cat='';
+function f(){const t=q.value.toLowerCase();for(const c of g.children)c.hidden=!((!cat||c.dataset.cat===cat)&&c.dataset.q.includes(t))}
+q.oninput=f;document.querySelectorAll('button').forEach(b=>b.onclick=()=>{cat=b.dataset.c;document.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));f()});
+</script></body></html>`);
+console.log(`built ${apps.length} apps -> dist/`);

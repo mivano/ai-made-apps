@@ -1,0 +1,46 @@
+{
+  "slug": "ovnl",
+  "name": "OVNL",
+  "url": "https://ovnl.app",
+  "tagline": {
+    "en": "Dutch public transport, live in 3D.",
+    "nl": "Het Nederlandse OV, live in 3D."
+  },
+  "description": {
+    "en": "A live 3D map of public transport in the Netherlands: trains, metros, trams, buses, ferries and planes. Ride along with a vehicle, see departures and delays per stop, plan a journey and view disruptions.",
+    "nl": "Een live 3D-kaart van het openbaar vervoer in Nederland: treinen, metro's, trams, bussen, veerboten en vliegtuigen. Rijd mee, bekijk vertrektijden en vertragingen en plan je reis."
+  },
+  "category": "transport",
+  "tags": [
+    "3d",
+    "live-data",
+    "trains",
+    "public-transport",
+    "map"
+  ],
+  "region": "Netherlands",
+  "languages": [
+    "nl",
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "Live Dutch public transport feeds",
+      "url": null,
+      "license": null,
+      "note": "exact feeds not verified yet"
+    }
+  ],
+  "screenshot": "screenshots/ovnl.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}

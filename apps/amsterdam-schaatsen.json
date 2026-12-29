@@ -1,0 +1,54 @@
+{
+  "slug": "amsterdam-schaatsen",
+  "name": "Amsterdam Schaatsen",
+  "url": "https://amsterdamschaatsen.com",
+  "tagline": {
+    "en": "Skate the frozen canals of Amsterdam in 3D.",
+    "nl": "Schaats over de bevroren grachten van Amsterdam."
+  },
+  "description": {
+    "en": "A 3D skating game covering the whole Amsterdam city centre. Hand-built landmarks, every other building placed where it really stands, time-of-day and fireworks.",
+    "nl": "Een 3D-schaatsspel over het hele centrum van Amsterdam, met handgebouwde bezienswaardigheden en alle andere gebouwen op hun echte plek."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "amsterdam",
+    "webgl"
+  ],
+  "region": "Amsterdam",
+  "languages": [
+    "nl",
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "3DBAG",
+      "url": "https://3dbag.nl",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Kadaster / PDOK",
+      "url": "https://www.pdok.nl",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "license": "ODbL"
+    }
+  ],
+  "screenshot": "screenshots/amsterdam-schaatsen.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}

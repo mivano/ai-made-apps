@@ -1,0 +1,37 @@
+{
+  "slug": "roffa-ride",
+  "name": "Roffa Ride",
+  "url": "https://roffaride.waimakers.app",
+  "tagline": {
+    "en": "Ride through all of Rotterdam on a Swapfiets, a felyx or a water taxi.",
+    "nl": "Rij door heel Rotterdam op een Swapfiets, felyx of watertaxi."
+  },
+  "description": {
+    "en": "Browser-based riding game set in Rotterdam: cycle on a Swapfiets, take a felyx scooter or sail the Maas by water taxi.",
+    "nl": "Rijd in je browser door heel Rotterdam op een Swapfiets, Check of felyx, of vaar met de watertaxi over de Maas."
+  },
+  "category": "game",
+  "tags": [
+    "game",
+    "rotterdam",
+    "bike",
+    "3d"
+  ],
+  "region": "Rotterdam",
+  "languages": [
+    "nl"
+  ],
+  "data_sources": [],
+  "screenshot": "screenshots/roffa-ride.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}

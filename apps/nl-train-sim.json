@@ -1,0 +1,37 @@
+{
+  "slug": "nl-train-sim",
+  "name": "NL Train Sim",
+  "url": "https://nl-train-sim.pages.dev",
+  "tagline": {
+    "en": "A Dutch train simulator in your browser.",
+    "nl": "Een Nederlandse treinsimulator in je browser."
+  },
+  "description": {
+    "en": "Pick a route between Amsterdam, Utrecht, The Hague, Arnhem, Nijmegen and Rotterdam, then drive the train from the cab or open the traffic control view. Works on phone and desktop. A hobby project.",
+    "nl": "Kies op de spoorkaart een rit tussen Amsterdam, Utrecht, Den Haag, Arnhem, Nijmegen en Rotterdam. Bestuur een trein of open de verkeersleiding."
+  },
+  "category": "transport",
+  "tags": [
+    "simulator",
+    "trains",
+    "game",
+    "railway"
+  ],
+  "region": "Netherlands",
+  "languages": [
+    "nl"
+  ],
+  "data_sources": [],
+  "screenshot": "screenshots/nl-train-sim.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}

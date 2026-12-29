@@ -1,0 +1,46 @@
+{
+  "slug": "fietsen-door-zwolle",
+  "name": "Fietsen door Zwolle",
+  "url": "https://fietsendoorzwolle.nl",
+  "tagline": {
+    "en": "Cycle through the real Zwolle in your browser.",
+    "nl": "Fiets in je browser door het echte Zwolle."
+  },
+  "description": {
+    "en": "Ride through the real city of Zwolle with the current weather and time of day. Start in your own street. Free, no account. Utrecht is also available.",
+    "nl": "Fiets door het echte Zwolle, met het weer en de tijd van nu. Begin in je eigen straat. Gratis en zonder account."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "bike",
+    "zwolle",
+    "utrecht",
+    "weather"
+  ],
+  "region": "Zwolle",
+  "languages": [
+    "nl"
+  ],
+  "data_sources": [
+    {
+      "name": "Live weather",
+      "url": null,
+      "license": null,
+      "note": "provider not verified yet"
+    }
+  ],
+  "screenshot": "screenshots/fietsen-door-zwolle.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}

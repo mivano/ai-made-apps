@@ -1,0 +1,38 @@
+{
+  "slug": "enterprise-d-walkthrough",
+  "name": "Enterprise-D 3D Walkthrough",
+  "url": "https://christian-stangier.com/tng/",
+  "tagline": {
+    "en": "An independent 3D walkthrough of the Enterprise-D.",
+    "nl": "Een onafhankelijke 3D-rondleiding door de Enterprise-D."
+  },
+  "description": {
+    "en": "Fan-made 3D walkthrough of 173 rooms across 42 decks, in the browser or in VR via WebXR.",
+    "nl": "Fanproject: verken 173 ruimtes op 42 dekken in je browser of in VR met WebXR."
+  },
+  "category": "entertainment",
+  "tags": [
+    "3d",
+    "webxr",
+    "vr",
+    "fan-project",
+    "star-trek"
+  ],
+  "region": null,
+  "languages": [
+    "en"
+  ],
+  "data_sources": [],
+  "screenshot": "screenshots/enterprise-d-walkthrough.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}

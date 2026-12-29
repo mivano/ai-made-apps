@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["slug", "name", "url", "tagline", "description", "category"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "name": {"type": "string"},
+    "url": {"type": "string", "format": "uri"},
+    "tagline": {"type": "object", "required": ["en"], "properties": {"en": {"type": "string"}, "nl": {"type": "string"}}},
+    "description": {"type": "object", "required": ["en"], "properties": {"en": {"type": "string"}, "nl": {"type": "string"}}},
+    "category": {"enum": ["game", "transport", "entertainment", "tool", "education", "other"]},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "region": {"type": ["string", "null"]},
+    "languages": {"type": "array", "items": {"type": "string"}},
+    "data_sources": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "url": {"type": ["string", "null"]}, "license": {"type": ["string", "null"]}, "note": {"type": "string"}}}},
+    "screenshot": {"type": "string"},
+    "built_with_ai": {"type": "object", "properties": {"claimed": {"type": "boolean"}, "tool": {"type": ["string", "null"]}, "verified": {"type": "boolean"}}},
+    "author": {"type": "object", "properties": {"name": {"type": ["string", "null"]}, "url": {"type": ["string", "null"]}}},
+    "added": {"type": "string"},
+    "status": {"enum": ["active", "offline"]}
+  }
+}

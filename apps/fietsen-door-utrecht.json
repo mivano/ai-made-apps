@@ -1,0 +1,46 @@
+{
+  "slug": "fietsen-door-utrecht",
+  "name": "Fietsen door Utrecht",
+  "url": "https://fietsendoorutrecht.nl",
+  "tagline": {
+    "en": "Cycle through the real Utrecht in your browser.",
+    "nl": "Fiets in je browser door het echte Utrecht."
+  },
+  "description": {
+    "en": "Ride through the real city of Utrecht with the current weather and time of day. Start in your own street. Free, no account. Sibling of Fietsen door Zwolle.",
+    "nl": "Fiets door het echte Utrecht, met het weer en de tijd van nu. Begin in je eigen straat. Gratis en zonder account."
+  },
+  "category": "game",
+  "tags": [
+    "3d",
+    "game",
+    "bike",
+    "zwolle",
+    "utrecht",
+    "weather"
+  ],
+  "region": "Utrecht",
+  "languages": [
+    "nl"
+  ],
+  "data_sources": [
+    {
+      "name": "Live weather",
+      "url": null,
+      "license": null,
+      "note": "provider not verified yet"
+    }
+  ],
+  "screenshot": "screenshots/fietsen-door-utrecht.jpg",
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "author": {
+    "name": null,
+    "url": null
+  },
+  "added": "2026-12-29",
+  "status": "active"
+}
