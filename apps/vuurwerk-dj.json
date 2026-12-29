@@ -37,8 +37,8 @@
   },
   "built_with_ai": {
     "claimed": true,
-    "tool": null,
-    "verified": false
+    "tool": "ChatGPT (GPT-6.3 Astra)",
+    "verified": true
   },
   "screenshot": "screenshots/vuurwerk-dj.jpg",
   "added": "2026-12-29T14:07:45+01:00",
