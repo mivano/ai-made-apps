@@ -17,7 +17,7 @@ Apps that someone built with AI in hours or days and hosted publicly: a website,
 
 ## Deploy
 
-Cloudflare Pages, connected to this repo from the Cloudflare dashboard: build command `node scripts/build.mjs`, output directory `dist`, no framework. Every push to `main` redeploys; no GitHub workflow needed.
+Cloudflare, connected to this repo from the dashboard (Workers & Pages → Create → Connect to Git). Build command `node scripts/build.mjs`, deploy command `npx wrangler deploy`, root path `/`. `wrangler.jsonc` points Cloudflare at `dist/`. Every push to `main` redeploys.
 
 ## Notes
 
