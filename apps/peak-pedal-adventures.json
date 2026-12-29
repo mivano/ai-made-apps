@@ -1,0 +1,27 @@
+{
+  "slug": "peak-pedal-adventures",
+  "name": "Peak Pedal Adventures",
+  "url": "https://jitha-afk.github.io/Peak-Pedal-Adventures-Game/",
+  "scope": "global",
+  "tagline": {
+    "en": "Ride a real Himalayan mountain-bike trail in your browser.",
+    "nl": "Fiets in je browser over een echt mountainbikepad in de Himalaya."
+  },
+  "description": {
+    "en": "A 3D mountain-bike game of the Shiv Dhak trail above Solan in Himachal Pradesh, India. The maker turned GoPro footage of his weekend ride and Google Earth imagery into a playable Three.js game, with rocks, bike and rider modelled by scripting Blender. Built in about two days.",
+    "nl": "Een 3D-mountainbikespel van het Shiv Dhak-pad boven Solan in Himachal Pradesh, India. De maker maakte van GoPro-beelden van zijn weekendrit en Google Earth-beelden een speelbaar Three.js-spel, met rotsen, fiets en rijder die via scripts in Blender zijn gemodelleerd. Gebouwd in zo'n twee dagen."
+  },
+  "category": "game",
+  "tags": ["3d", "game", "threejs", "cycling", "mountain-bike", "india"],
+  "region": "Himachal Pradesh, India",
+  "languages": ["en"],
+  "data_sources": [
+    { "name": "Google Earth imagery (terrain)", "url": null, "license": null, "note": "plus the maker's own GoPro footage" }
+  ],
+  "author": { "name": "Jitesh Thakur", "url": "https://jitha-afk.github.io/blog/" },
+  "built_with_ai": { "claimed": true, "tool": "Claude Opus 5.6", "verified": true },
+  "screenshot": "screenshots/peak-pedal-adventures.jpg",
+  "added": "2026-12-29T20:00:02+01:00",
+  "status": "active",
+  "source": "https://jitha-afk.github.io/blog/posts/nobody-is-coming-to-slow-this-down/"
+}
