@@ -8,22 +8,65 @@
     "nl": "Elk blok, elke straat, halte en boom van Gldani in Tbilisi, in 3D."
   },
   "description": {
-    "en": "A living 3D map of Gldani, a large Soviet-era housing district of Tbilisi, Georgia. It shows every apartment block, street, bus stop and tree, 1,200+ places, live buses, weather, the sun and rainwater. You can explore the district, ride along with real buses and read about its microdistricts, history and heritage. The site is in Georgian and English.",
-    "nl": "Een levende 3D-kaart van Gldani, een grote woonwijk uit de Sovjettijd in Tbilisi, Georgië. Je ziet elk flatgebouw, elke straat, bushalte en boom, ruim 1.200 plekken, live bussen, weer, zon en regenwater. Je kunt de wijk verkennen, met echte bussen meerijden en lezen over de microwijken, geschiedenis en erfgoed. De site is in het Georgisch en Engels."
+    "en": "A living 3D map of Gldani, a large Soviet-era housing district of Tbilisi, Georgia. It shows every apartment block, street, bus stop and tree, 1,200+ places, live buses, weather, the sun and rainwater. You can explore the district, fly through it in an FPV drone view, ride along with real buses and read about its microdistricts, history and heritage. The site is in Georgian and English.",
+    "nl": "Een levende 3D-kaart van Gldani, een grote woonwijk uit de Sovjettijd in Tbilisi, Georgië. Je ziet elk flatgebouw, elke straat, bushalte en boom, ruim 1.200 plekken, live bussen, weer, zon en regenwater. Je kunt de wijk verkennen, er in een FPV-dronevlucht doorheen vliegen, met echte bussen meerijden en lezen over de microwijken, geschiedenis en erfgoed. De site is in het Georgisch en Engels."
   },
   "category": "data",
-  "tags": ["3d", "map", "city", "transport", "weather", "georgia", "open-data"],
-  "region": "Gldani, Tbilisi, Georgia",
-  "languages": ["ka", "en"],
-  "data_sources": [
-    { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/copyright", "license": "ODbL", "note": null },
-    { "name": "ALOS AW3D30 (JAXA) and NASADEM", "url": null, "license": null, "note": "terrain" },
-    { "name": "Copernicus Sentinel-2", "url": null, "license": null, "note": "greenness" },
-    { "name": "Open-Meteo and CAMS", "url": "https://open-meteo.com/", "license": "CC BY 4.0", "note": "weather and air quality" },
-    { "name": "Tbilisi Transport", "url": null, "license": null, "note": "live bus positions" }
+  "tags": [
+    "3d",
+    "map",
+    "city",
+    "transport",
+    "weather",
+    "georgia",
+    "open-data"
   ],
-  "author": { "name": "Irakli Kavtaradze", "url": null },
-  "built_with_ai": { "claimed": true, "tool": null, "verified": false },
+  "region": "Gldani, Tbilisi, Georgia",
+  "languages": [
+    "ka",
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL",
+      "note": null
+    },
+    {
+      "name": "ALOS AW3D30 (JAXA) and NASADEM",
+      "url": null,
+      "license": null,
+      "note": "terrain"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "url": null,
+      "license": null,
+      "note": "greenness"
+    },
+    {
+      "name": "Open-Meteo and CAMS",
+      "url": "https://open-meteo.com/",
+      "license": "CC BY 4.0",
+      "note": "weather and air quality"
+    },
+    {
+      "name": "Tbilisi Transport",
+      "url": null,
+      "license": null,
+      "note": "live bus positions"
+    }
+  ],
+  "author": {
+    "name": "Irakli Kavtaradze",
+    "url": null
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "Claude Opus 5.6 (main build), Claude Fable 5.2 (analysis, optimising, debugging)",
+    "verified": true
+  },
   "screenshot": "screenshots/gldani-map.jpg",
   "added": "2026-12-29T22:30:00+01:00",
   "status": "active",
