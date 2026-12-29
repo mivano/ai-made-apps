@@ -1,0 +1,46 @@
+{
+  "slug": "dont-unhitch",
+  "name": "Don't Unhitch",
+  "url": "https://dontunhitch.com/",
+  "scope": "global",
+  "tagline": {
+    "en": "A multiplayer EV towing simulator, based on real life.",
+    "nl": "Een multiplayer-sleepsimulator met een elektrische auto, gebaseerd op het echte leven."
+  },
+  "description": {
+    "en": "Tow a 26-foot Airstream with a Rivian R1T across the US. The maker sold his house to live on the road, and turned the long-distance EV towing experience into a silly but fun game: accurate charging curves, fast-charger layouts built automatically from public imagery, racing trailers between chargers, a Trailer School, restaurants and gyms, and your own pets. Multiplayer, free in your browser.",
+    "nl": "Sleep een Airstream van 26 voet met een Rivian R1T door de VS. De maker verkocht zijn huis om op de weg te leven en maakte van het lange-afstand-trekken met een elektrische auto een gekke maar leuke game: realistische laadcurves, snelladerlay-outs automatisch opgebouwd uit openbare luchtfoto's, trailers racen tussen laders, een Trailer School, restaurants, sportscholen en je eigen huisdieren. Multiplayer en gratis in de browser."
+  },
+  "category": "game",
+  "tags": [
+    "game",
+    "multiplayer",
+    "ev",
+    "simulator",
+    "usa"
+  ],
+  "region": "United States",
+  "languages": [
+    "en"
+  ],
+  "data_sources": [
+    {
+      "name": "Public imagery (for fast-charger layouts)",
+      "url": null,
+      "license": null
+    }
+  ],
+  "author": {
+    "name": "Karthik Arumugham",
+    "url": null
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": "ChatGPT (GPT-6.3 Astra)",
+    "verified": true
+  },
+  "screenshot": "screenshots/dont-unhitch.jpg",
+  "added": "2026-12-29T15:35:14+01:00",
+  "status": "active",
+  "source": "LinkedIn post by Karthik Arumugham"
+}
