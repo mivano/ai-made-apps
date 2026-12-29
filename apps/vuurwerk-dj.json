@@ -1,0 +1,47 @@
+{
+  "slug": "vuurwerk-dj",
+  "name": "Vuurwerk DJ",
+  "url": "https://www.sharon.life/vuurwerk-dj/",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "Be the director of your own digital fireworks show.",
+    "nl": "Word zelf de regisseur van je eigen digitale vuurwerkshow."
+  },
+  "description": {
+    "en": "Design a digital fireworks show above one of 100 Dutch cities (or your own photo): choose colours, effects and the moment of ignition, and let the fireworks go off to the beat of the music. Works on phone, tablet and TV, and you can send a show with a personal New Year's wish to a friend. Free, no account. Available until 6 January.",
+    "nl": "Maak een digitale vuurwerkshow boven een van 100 Nederlandse steden: kies kleuren, effecten en het moment van afsteken, en laat het vuurwerk afgaan op de maat van de muziek. Werkt op telefoon, tablet en tv, en je kunt een show met een persoonlijke nieuwjaarswens doorsturen. Gratis, zonder account en beschikbaar t/m 6 januari."
+  },
+  "category": "entertainment",
+  "tags": [
+    "fireworks",
+    "music",
+    "new-year",
+    "creative",
+    "netherlands"
+  ],
+  "region": "Netherlands",
+  "languages": [
+    "nl"
+  ],
+  "data_sources": [
+    {
+      "name": "100 Dutch city skylines",
+      "url": null,
+      "license": null,
+      "note": "source not named"
+    }
+  ],
+  "author": {
+    "name": "Stefan van Dijk",
+    "url": null
+  },
+  "built_with_ai": {
+    "claimed": true,
+    "tool": null,
+    "verified": false
+  },
+  "screenshot": "screenshots/vuurwerk-dj.jpg",
+  "added": "2026-12-29T14:07:45+01:00",
+  "status": "active",
+  "source": "https://lnkd.in/eNHEFGDG"
+}
