@@ -1,0 +1,28 @@
+{
+  "slug": "openski",
+  "name": "OpenSki",
+  "url": "https://www.openski.dev/",
+  "scope": "global",
+  "tagline": {
+    "en": "Ski, snowboard or paraglide real Swiss mountains in your browser.",
+    "nl": "Ski, snowboard of paraglide op echte Zwitserse bergen in je browser."
+  },
+  "description": {
+    "en": "A free, open-source ski game that turns public map data into real mountains. Ski, snowboard, paraglide or speed fly over Schwarzsee in Switzerland, solo or with friends, with no account and no download, on computer or phone. The engine lets anyone build their own ski area from open maps.",
+    "nl": "Een gratis, open-source skispel dat openbare kaartdata omzet in echte bergen. Ski, snowboard, paraglide of speedfly boven Schwarzsee in Zwitserland, alleen of met vrienden, zonder account en zonder download, op computer of telefoon. Met de engine kan iedereen een eigen skigebied bouwen uit open kaarten."
+  },
+  "category": "game",
+  "tags": ["3d", "game", "multiplayer", "open-source", "switzerland", "winter", "threejs"],
+  "region": "Schwarzsee, Switzerland",
+  "languages": ["en"],
+  "data_sources": [
+    { "name": "swisstopo (swissALTI3D, swissBUILDINGS3D, swissTLM3D and more)", "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices", "license": "swisstopo open geodata terms", "note": "terrain, buildings, lakes, forest and lift lines" },
+    { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/copyright", "license": "ODbL", "note": "roads and pistes" }
+  ],
+  "author": { "name": "Michael Baeriswyl", "url": "https://github.com/michaelbaeriswyl" },
+  "built_with_ai": { "claimed": true, "tool": null, "verified": false },
+  "screenshot": "screenshots/openski.jpg",
+  "added": "2026-12-29T23:00:00+01:00",
+  "status": "active",
+  "source": "https://github.com/michaelbaeriswyl/OpenSki"
+}
