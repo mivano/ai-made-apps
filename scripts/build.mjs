@@ -88,7 +88,7 @@ const filterBtn = (k, v, inner, cls = '') => `<button type="button" class="${cls
 // ---------- page shell ----------
 function shell({ title, desc, canonical, image, body, ld, extraHead = '', script = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<script>(function(){var d=document.documentElement,s=localStorage.getItem('theme');d.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var q=new URLSearchParams(location.search).get('lang'),l=localStorage.getItem('lang'),n=(navigator.languages||[navigator.language||'en']).some(function(x){return /^nl\\b/i.test(x)});d.lang=(q==='nl'||q==='en')?q:(l==='nl'||l==='en')?l:(n?'nl':'en')})()</script>
+<script>(function(){var d=document.documentElement,s=localStorage.getItem('theme');d.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var q=new URLSearchParams(location.search).get('lang'),l=localStorage.getItem('lang');d.lang=(q==='nl'||q==='en')?q:(l==='nl'||l==='en')?l:'en'})()</script>
 <title>${e(title)}</title>
 <meta name="description" content="${e(desc)}">
 <link rel="canonical" href="${canonical}">
