@@ -1,0 +1,30 @@
+{
+  "slug": "orbit",
+  "name": "Orbit",
+  "url": "https://peterincan95.github.io/orbit/",
+  "scope": "global",
+  "tagline": {
+    "en": "A cinematic globe in the look of photos from every era of space exploration.",
+    "nl": "Een filmische globe in de stijl van foto's uit elk tijdperk van de ruimtevaart."
+  },
+  "description": {
+    "en": "A cinematic globe explorer that recreates the look of photos and video from different eras of space exploration. It draws on NASA Blue Marble imagery with live cloud cover, wildfire, wind and ocean-current data.",
+    "nl": "Een filmische globe-verkenner die de look van foto's en video uit verschillende tijdperken van de ruimtevaart nabootst. Hij gebruikt NASA Blue Marble-beelden met actuele data over bewolking, bosbranden, wind en zeestromingen."
+  },
+  "category": "data",
+  "tags": ["3d", "globe", "space", "weather", "nasa", "visualization"],
+  "region": "Worldwide",
+  "languages": ["en"],
+  "data_sources": [
+    { "name": "NASA Blue Marble", "url": null, "license": null, "note": null },
+    { "name": "NOAA cloud cover", "url": null, "license": null, "note": null },
+    { "name": "NASA FIRMS", "url": null, "license": null, "note": "wildfire data" },
+    { "name": "GEOS-FP", "url": null, "license": null, "note": "wind and ocean currents" }
+  ],
+  "author": { "name": "Peter Atwood", "url": "https://www.linkedin.com/in/peter-atwood-60b9ba18a/" },
+  "built_with_ai": { "claimed": true, "tool": "Claude", "verified": true },
+  "screenshot": "screenshots/orbit.jpg",
+  "added": "2026-12-30T09:00:00+01:00",
+  "status": "active",
+  "source": "https://github.com/mivano/ai-made-apps/issues/5"
+}

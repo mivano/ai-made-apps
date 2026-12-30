@@ -1,0 +1,27 @@
+{
+  "slug": "world-never-ends",
+  "name": "World Never Ends",
+  "url": "https://worldneverends.com/",
+  "scope": "global",
+  "tagline": {
+    "en": "Describe a world. Walk into it.",
+    "nl": "Beschrijf een wereld. Loop erin."
+  },
+  "description": {
+    "en": "An ever-growing atlas of 3D worlds made by people and AI together. Turn text, photos, maps or imagined places into explorable 3D environments that run in your browser. Create and extend worlds with your own ChatGPT or Claude account through MCP. Published worlds keep their creation history, credit and licence.",
+    "nl": "Een groeiende atlas van 3D-werelden die mensen en AI samen maken. Maak van tekst, foto's, kaarten of verzonnen plekken verkenbare 3D-omgevingen die in je browser draaien. Maak en breid werelden uit met je eigen ChatGPT- of Claude-account via MCP. Gepubliceerde werelden bewaren hun creatiegeschiedenis, naamsvermelding en licentie."
+  },
+  "category": "tool",
+  "tags": ["3d", "worlds", "mcp", "generative", "explore"],
+  "region": "Worldwide",
+  "languages": ["en"],
+  "data_sources": [
+    { "name": "Public geographic, architectural and historical references", "url": null, "license": null, "note": "varies per world; no single dataset verified by the maker" }
+  ],
+  "author": { "name": "Yosun Chang", "url": "https://www.linkedin.com/in/yosun" },
+  "built_with_ai": { "claimed": true, "tool": "OpenAI Codex (GPT-6.3 Astra)", "verified": true },
+  "screenshot": "screenshots/world-never-ends.jpg",
+  "added": "2026-12-30T09:00:02+01:00",
+  "status": "active",
+  "source": "https://github.com/mivano/ai-made-apps/issues/3"
+}
