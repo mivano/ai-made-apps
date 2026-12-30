@@ -1,0 +1,27 @@
+{
+  "slug": "bike-nyc",
+  "name": "Ride a bike through New York",
+  "url": "https://bikenyc.netlify.app/",
+  "scope": "global",
+  "tagline": {
+    "en": "Fly over Manhattan, land on a bike and ride anywhere.",
+    "nl": "Vlieg over Manhattan, land op een fiets en rijd overal heen."
+  },
+  "description": {
+    "en": "A 3D New York in your browser. Fly over Manhattan, land wherever you like and ride a bike through the streets.",
+    "nl": "Een 3D New York in je browser. Vlieg over Manhattan, land waar je maar wilt en fiets door de straten."
+  },
+  "category": "game",
+  "tags": ["3d", "game", "cycling", "city", "new-york", "threejs"],
+  "region": "New York City, USA",
+  "languages": ["en"],
+  "data_sources": [
+    { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/copyright", "license": "ODbL", "note": "named in the app's code" }
+  ],
+  "author": { "name": "Unknown", "url": null },
+  "built_with_ai": { "claimed": true, "tool": null, "verified": false },
+  "screenshot": "screenshots/bike-nyc.jpg",
+  "added": "2026-12-30T09:00:01+01:00",
+  "status": "active",
+  "source": "https://github.com/mivano/ai-made-apps/issues/4"
+}
