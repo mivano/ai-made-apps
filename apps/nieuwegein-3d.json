@@ -1,0 +1,27 @@
+{
+  "slug": "nieuwegein-3d",
+  "name": "Nieuwegein op ware grootte",
+  "url": "https://nieuwegein.jwh.app/",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "All of Nieuwegein as a game: walk, cycle, drive and steer the tram.",
+    "nl": "Heel Nieuwegein als spel: loop, fiets, rijd auto en bestuur de tram."
+  },
+  "description": {
+    "en": "The whole of Nieuwegein rebuilt at full scale as a browser game. Walk around, drive tram 21 or bus 74, look up your own house, fly through the city in a wingsuit, play fire brigade, ambulance or police, fight zombies (with a kids mode to switch off) or go shopping at City Plaza. Everything is open source: the engine and the city are separate repositories, so anyone can copy or make their own city.",
+    "nl": "Heel Nieuwegein op ware grootte nagebouwd als spel in de browser. Rondlopen, tram 21 of bus 74 besturen, je eigen huis opzoeken, met een wingsuit door de stad vliegen, brandweer, ambulance of politie spelen, tegen zombies vechten (met een kidsmodus om uit te zetten) of winkelen in City Plaza. Alles is open source: de engine en de stad zijn losse repositories, zodat iedereen ze kan kopiëren of een eigen stad kan maken."
+  },
+  "category": "game",
+  "tags": ["3d", "game", "open-world", "nieuwegein", "open-data", "open-source", "transport"],
+  "region": "Nieuwegein",
+  "languages": ["nl"],
+  "data_sources": [
+    { "name": "Open map data", "url": null, "license": null, "note": "sources not listed on the page; the engine uses open map data" }
+  ],
+  "author": { "name": "Jan Willem Hengeveld", "url": "https://github.com/jwhengeveld" },
+  "built_with_ai": { "claimed": true, "tool": null, "verified": false },
+  "screenshot": "screenshots/nieuwegein-3d.jpg",
+  "added": "2027-01-01T10:00:01+01:00",
+  "status": "active",
+  "source": "https://github.com/jwhengeveld/openworld-nl-nieuwegein"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "hanzestad-harderwijk",
+  "name": "Hanzestad Harderwijk",
+  "url": "https://harderwijkgame.nl/",
+  "scope": "netherlands",
+  "tagline": {
+    "en": "Walk, cycle and sail through the real centre of Harderwijk.",
+    "nl": "Loop, fiets en vaar door de echte binnenstad van Harderwijk."
+  },
+  "description": {
+    "en": "An open-world game set in the real old town of Harderwijk. Take a bike, car or boat, do missions, earn money, build your own business, go wakeboarding, catch a pike in the harbour and find Hanz, the stolen Hanseatic horse. Switch between summer evening, Christmas Eve, early morning and rainy night. Open source, with no cookies.",
+    "nl": "Een open-wereldspel in de echte binnenstad van Harderwijk. Pak een fiets, auto of boot, doe missies, verdien geld, bouw je eigen bedrijf op, ga wakeboarden, vang een snoek in de haven en zoek Hanz, het gestolen Hanzepaardje. Kies tussen zomeravond, kerstavond, vroege ochtend en regen in de nacht. Open source en zonder cookies."
+  },
+  "category": "game",
+  "tags": ["3d", "game", "open-world", "harderwijk", "open-data", "bag", "open-source"],
+  "region": "Harderwijk",
+  "languages": ["nl"],
+  "data_sources": [
+    { "name": "3DBAG (TU Delft 3D geoinformation and 3DGI)", "url": "https://3dbag.nl/", "license": "CC BY 4.0", "note": "buildings" },
+    { "name": "Beeldmateriaal.nl aerial photo via PDOK", "url": "https://www.pdok.nl/", "license": "CC BY 4.0", "note": null },
+    { "name": "BGT and AHN", "url": null, "license": null, "note": "streets, trees and height" },
+    { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/copyright", "license": "ODbL", "note": "shops and roads" }
+  ],
+  "author": { "name": "Harm (luth.nl)", "url": "https://luth.nl/" },
+  "built_with_ai": { "claimed": true, "tool": null, "verified": false },
+  "screenshot": "screenshots/hanzestad-harderwijk.jpg",
+  "added": "2027-01-01T10:00:00+01:00",
+  "status": "active",
+  "source": "https://harderwijkgame.nl/"
+}

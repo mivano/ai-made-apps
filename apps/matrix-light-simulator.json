@@ -1,0 +1,25 @@
+{
+  "slug": "matrix-light-simulator",
+  "name": "Matrix Light Simulator",
+  "url": "https://eduhsoj.github.io/matrix-light-simulator/",
+  "scope": "global",
+  "tagline": {
+    "en": "See how adaptive matrix LED headlights work, in 3D.",
+    "nl": "Zie in 3D hoe adaptieve matrix-LED-koplampen werken."
+  },
+  "description": {
+    "en": "An interactive 3D simulator of matrix LED headlights. See which of the 102 pixels per lamp go dark for other cars, with presets for roads, scenarios and traffic (including a German Autobahn), four quality levels and many settings to play with. An unofficial hobby project, built in a few hours.",
+    "nl": "Een interactieve 3D-simulator van matrix-LED-koplampen. Zie welke van de 102 pixels per lamp uitgaan voor andere auto's, met presets voor wegen, scenario's en verkeer (ook een Duitse Autobahn), vier kwaliteitsniveaus en veel instellingen. Een onofficieel hobbyproject, in een paar uur gebouwd."
+  },
+  "category": "tool",
+  "tags": ["3d", "simulator", "cars", "lights", "threejs", "open-source"],
+  "region": "Worldwide",
+  "languages": ["en", "de"],
+  "data_sources": [],
+  "author": { "name": "eduhsoj", "url": "https://github.com/eduhsoj" },
+  "built_with_ai": { "claimed": true, "tool": "Claude", "verified": true },
+  "screenshot": "screenshots/matrix-light-simulator.jpg",
+  "added": "2027-01-01T10:00:02+01:00",
+  "status": "active",
+  "source": "https://github.com/eduhsoj/matrix-light-simulator"
+}
