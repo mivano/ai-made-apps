@@ -1,0 +1,25 @@
+{
+  "slug": "godfroid-museum",
+  "name": "Godfroid, Still Fiction (a museum website)",
+  "url": "https://photography.cgodfroid.eu/en/",
+  "scope": "global",
+  "tagline": {
+    "en": "A museum that is a website: 70 rooms for ten years of photographs.",
+    "nl": "Een museum dat een website is: 70 zalen voor tien jaar foto's."
+  },
+  "description": {
+    "en": "A virtual museum of five floors and about 70 rooms, one per photo series, each with its own light, material and atmosphere: a forest of ferns under a vault, glass poppies hanging from the ceiling, a black theatre with a curtain. It shows ten years of Christophe Godfroid's photographs of models. The photos are his own and each one is labelled if it was retouched with AI. ChatGPT made the images of the building and rooms, and Claude wrote the code.",
+    "nl": "Een virtueel museum met vijf verdiepingen en ongeveer 70 zalen, één per fotoserie, elk met eigen licht, materiaal en sfeer: een varenbos onder een gewelf, glazen klaprozen aan het plafond, een zwart theater met een gordijn. Het toont tien jaar foto's van modellen van Christophe Godfroid. De foto's zijn van hemzelf en elke met AI bewerkte foto is gelabeld. ChatGPT maakte de beelden van het gebouw en de zalen, Claude schreef de code."
+  },
+  "category": "entertainment",
+  "tags": ["art", "photography", "museum", "design", "immersive"],
+  "region": "Worldwide",
+  "languages": ["en", "fr"],
+  "data_sources": [],
+  "author": { "name": "Christophe Godfroid", "url": "https://photography.cgodfroid.eu/en/" },
+  "built_with_ai": { "claimed": true, "tool": "Claude (code), ChatGPT (images)", "verified": true },
+  "screenshot": "screenshots/godfroid-museum.jpg",
+  "added": "2027-01-01T18:00:00+01:00",
+  "status": "active",
+  "source": "https://photography.cgodfroid.eu/en/"
+}
